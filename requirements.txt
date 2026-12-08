@@ -1,0 +1,4 @@
+# Pin tensorflow-cpu to the SAME version you trained with on Colab (e.g. tensorflow-cpu==2.19.0)
+tensorflow-cpu
+streamlit>=1.40
+numpy
